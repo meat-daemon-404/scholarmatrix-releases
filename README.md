@@ -8,4 +8,4 @@ Windows 桌面版安装包（NSIS，约 97 MB）官方下载渠道。
 - 网页版：<https://scholarmatrix.pages.dev>
 - 产品官网：<https://scholarmatrix.pages.dev/land/>
 
-> 源码仓库暂为私有，开源计划另行公布。安装包由挑战杯参赛团队构建并发布。
+> 源码仓库暂为私有，开源计划另行公布。
