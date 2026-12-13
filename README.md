@@ -11,9 +11,15 @@
 | 平台 | 发行物形态 | 下载入口 | 运行要求 |
 | :--- | :--- | :--- | :--- |
 | **Web 云端工作台（免安装）** | PWA 响应式网页端 | <https://scholarmatrix.pages.dev> | Chrome / Edge / Safari / Firefox 现代浏览器 |
-| **Windows 桌面版** | `ScholarMatrix-Setup-1.0.0.exe` (NSIS 安装包) | [前往 Releases 下载](https://github.com/meat-daemon-404/scholarmatrix-releases/releases/latest) | Windows 10 / 11 (64-bit)，支持本地 PDF 缓存与系统托盘常驻 |
-| **Android 移动端** | `ScholarMatrix-1.0.0.apk` | [前往 Releases 下载](https://github.com/meat-daemon-404/scholarmatrix-releases/releases/latest) | Android 9.0 (API 28) 及以上 |
-| **自动更新清单** | `latest.json` | 供桌面端与移动端客户端启动时自动检查版本与热更新 | 覆盖 `windows-x86_64`、`darwin-aarch64`、`darwin-x86_64`、`linux-x86_64`、`android` 等 7 大平台标识 |
+| **Windows 桌面版** | `ScholarMatrix-Setup-1.0.0.exe` (NSIS 安装包) | [下载 Windows 1.0.0](https://github.com/meat-daemon-404/scholarmatrix-releases/releases/download/v1.0.0/ScholarMatrix-Setup-1.0.0.exe) | Windows 10 / 11 (64-bit)，支持本地 PDF 缓存与系统托盘常驻 |
+| **Android 移动端** | `ScholarMatrix-1.0.1.apk` | [下载 Android 1.0.1](https://github.com/meat-daemon-404/scholarmatrix-releases/releases/download/v1.0.1/ScholarMatrix-1.0.1.apk) | Android 9.0 (API 28) 及以上 |
+| **自动更新清单** | `latest.json` | [下载最新清单](https://github.com/meat-daemon-404/scholarmatrix-releases/releases/latest/download/latest.json) | 7 个安装包入口和 1 个移动端网页更新包 |
+
+客户端用 `latest.json` 检查更新。桌面版与移动版可能分批发布：手动下载时，在 `platforms` 中查找对应平台的 `file`。若条目指定了 `tag`，请在该版本的发行页下载；否则使用最新发行页。
+
+- Windows：`windows`；Android：`android`；移动端网页更新包：`webbundle`。
+- macOS：`macos-arm64`、`macos-x64`。
+- Linux：`linux-appimage`、`linux-deb`、`linux-targz`。
 
 ## 客户端核心特性
 
